@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  color: #1e3a8a;
+  margin-top: 0;
+}
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.search-form {
+  display: flex;
+  gap: 6px;
+}
+input[type="text"],
+input[type="email"],
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+}
+.search-form input[type="text"] {
+  width: 220px;
+  margin-bottom: 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+th {
+  background: #1e3a8a;
+  color: #fff;
+}
+.btn {
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: #eee;
+  color: #333;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-block;
+}
+.btn-primary {
+  background: #1e3a8a;
+  color: #fff;
+  border: none;
+}
+.btn-edit {
+  background: #1d2e5b;
+  color: #fff;
+  border: none;
+}
+.btn-delete {
+  background: #2f5775;
+  color: #fff;
+  border: none;
+}
+.alert {
+  background: #dcfce7;
+  color: #166534;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+.form-box label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+.form-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
